@@ -14,9 +14,19 @@ The lowest layer of the components includes three fundamental APIs
 
 ### Immutable Content API
 
+This API allows for storage and retrieval of content. Content items are accessed via their slug and/or unique Id. This allows for multiple versions of a piece of content to exist for each slug.
+
+It is expected that this API will largely be used for writes, with the majority of content access taking place via the state API, although this is not mandated.
+
+It is also possible to retrieve a short form of a content item, referred to as a content summary, and a list of previous versions of content with a specific slug.
+
 ### Content State API
 
+This API allows for the management of state for each piece of content, and allows for content items to participate in multiple workflows simultaneously. Content can be retrieved by its current state for a particular workflow, and it is also possible to retrieve a history for a piece of content in a specific workflow.
+
 ### Rendering API
+
+The API provides low level rendering functionality for different content templating systems - e.g. Markdown, Liquid, etc.
 
 ## Level 1 - Workflow
 
