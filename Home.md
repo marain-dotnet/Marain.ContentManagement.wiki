@@ -6,7 +6,7 @@ Marain.ContentManagement is a platform on which CMS-based solutions can be built
 
 The core CMS components are split into two layers. These can be used within an application to provide basic content management functionality, or alternatively they can be used as the basis of a fully fledged CMS solution.
 
-[Conceptual architecture](https://endjincdn.blob.core.windows.net/wiki-assets/marain/contentmanagement/cms-architecture.png)
+![Architecture](https://endjincdn.blob.core.windows.net/wiki-assets/marain/contentmanagement/cms-architecture.png)
 
 ## Level 0 - Core APIs
 
